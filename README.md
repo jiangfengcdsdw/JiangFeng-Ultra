@@ -4,16 +4,6 @@
 
 <p><strong>基于 KernelSU Next 深度定制的 Root 管理器</strong></p >
 
-<p>
-  <a href=" ">
-    < img alt="version" src="https://img.shields.io/badge/version-v3.4.2--ultra.1-D9481F?style=flat-square">
-  </a >
-  < img alt="base" src="https://img.shields.io/badge/base-KernelSU%20Next%20v3.4.2-111111?style=flat-square">
-  < img alt="platform" src="https://img.shields.io/badge/Android-14%20~%2017-3DDC84?style=flat-square&logo=android&logoColor=white">
-  < img alt="arch" src="https://img.shields.io/badge/ABI-arm64--v8a-555555?style=flat-square">
-  < img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square">
-</p >
-
 </div>
 
 > **江枫 Ultra 不是简单换个皮肤的 KernelSU。**  
