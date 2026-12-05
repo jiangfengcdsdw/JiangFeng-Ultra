@@ -1,13 +1,1 @@
-name: Telegram Notify
-on:
-  release:
-    types: [published]
-jobs:
-  notify:
-    runs-on: ubuntu-latest
-    steps:
-    - name: Send Message via Curl
-      run: |
-        curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
-        -d "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
-        -d "text=🚀 江枫 ultra 发布新版本啦！%0A版本: ${{ github.event.release.tag_name }}%0A下载链接: ${{ github.event.release.html_url }}"
+
