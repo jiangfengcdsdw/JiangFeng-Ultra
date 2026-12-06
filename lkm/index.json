@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "entries": [
+    {
+      "kernel": "6.1.166-dirty",
+      "kmi": "android14-6.1",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
+      "sha256": "4f1c1f679e72b67b94787b5e1b1dd8777b470251e37602d07f83435e745c22ef"
+    },
+    {
+      "kernel": "6.6.127-4k-g46a034eca005-dirty",
+      "kmi": "android15-6.6",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
+      "sha256": "1ba66655e3299ae28a0bb0ae268743dae3a7e4c3cd81c28d83ace118d6c6c691"
+    },
+    {
+      "kernel": "6.12.76-4k",
+      "kmi": "android16-6.12",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
+      "sha256": "1b5595b444923b4fee058e9feb2777d82a2d4e3ec1828c4e0b3921d00c27d03d"
+    },
+    {
+      "kernel": "6.18.32-4k-g47cc22554442-dirty",
+      "kmi": "android17-6.18",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
+      "sha256": "84d8d0bc602a2456968b672eb724bfd2795b1f989e11dd6f99839ada86f1e416"
+    },
+    {
+      "kernel": "*",
+      "kmi": "android14-6.1",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
+      "sha256": "4f1c1f679e72b67b94787b5e1b1dd8777b470251e37602d07f83435e745c22ef"
+    },
+    {
+      "kernel": "*",
+      "kmi": "android15-6.6",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
+      "sha256": "1ba66655e3299ae28a0bb0ae268743dae3a7e4c3cd81c28d83ace118d6c6c691"
+    },
+    {
+      "kernel": "*",
+      "kmi": "android16-6.12",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
+      "sha256": "1b5595b444923b4fee058e9feb2777d82a2d4e3ec1828c4e0b3921d00c27d03d"
+    },
+    {
+      "kernel": "*",
+      "kmi": "android17-6.18",
+      "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
+      "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
+      "sha256": "84d8d0bc602a2456968b672eb724bfd2795b1f989e11dd6f99839ada86f1e416"
+    }
+  ]
+}
