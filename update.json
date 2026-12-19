@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.0",
-  "versionCode": 1,
-  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v1.0.0/Ultra.apk",
-  "changelog": "1. 江枫 Ultra 首个版本发布\n2. 全新 UI 界面\n3. 优化环境隐藏"
+  "version": "v3.4.2-ultra.13",
+  "versionCode": 33413,
+  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v3.4.2-ultra.13/JiangFeng_Ultra_v3.4.2-ultra.13_33413.apk",
+  "changelog": "1. 合并 KernelSU-Next 3.4.2-dev，内核 UAPI 升到 7\n2. 四个分支（6.1 / 6.6 / 6.12 / 6.18）LKM 全部按 dev 源码重编为 UAPI 7\n3. 安装页改为只自动使用 APK 内置 LKM，不再被云端 index.json 的通配条目覆盖\n4. 首页标题改为「尊贵的Ultra使用者」，去掉快捷操作栏、页脚与随机语录\n5. 顶栏在线状态左侧加入纯图标快捷重启按钮\n6. 其它：preinit 提示、启动动画开关、late-load 限制、移除 block modules、安全修复"
 }
