@@ -1,41 +1,12 @@
-# 江枫 Ultra · 云端 LKM 清单
+# 江枫 Ultra · 云端 LKM（仅兼容旧版客户端）
 
-客户端安装页会先用 `uname -r` 向下面两个地址请求 `lkm/index.json`：
+> `v3.4.2-ultra.12` 起，管理器已改为与上游 KernelSU-Next 一致：**只自动使用 APK 内置的四个 KMI（6.1 / 6.6 / 6.12 / 6.18）LKM，不再请求云端 `lkm/index.json`**。
+
+本目录保留给仍在使用 `ultra.11` 及更早版本的用户：那些版本的管理器安装页仍会请求下面的地址：
 
 - `https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/index.json`
 - `https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/index.json`
 
-匹配顺序：先找 `kernel` 与设备 `uname -r` 完全一致的条目；没有就找同 KMI 的 `"kernel": "*"` 通用条目；都没有或下载失败，回退到 APK 内置的 6.1 / 6.6 / 6.12 / 6.18 大类。
+`index.json` 里的四个 ko 已全部更新为 **UAPI 7**（与 `ultra.12+` 的内置 LKM 相同，均包含江枫证书哈希），旧版管理器即使命中云端条目，也不会再被旧 UAPI 5 的 ko 覆盖。
 
-`"kernel": "*"` 条目用于给同一 KMI 的所有 6.x 用户统一下发通用 ko，后续只更新服务器文件即可，不必发新版 APK；精确条目用于给某个具体内核版本单独投喂。
-
-## 上传方法
-
-把本目录整个 `lkm/` 放到仓库根目录，提交并推送：
-
-```bash
-git add lkm
-git commit -m "Add LKM cloud index"
-git push
-```
-
-推送后 jsDelivr 首次可能有几分钟缓存，GitHub raw 立即可用。
-
-## 新增一个内核版本
-
-1. 用目标内核源码编译出 `kernelsu.ko`；
-2. 计算 SHA-256；
-3. 把 ko 放进 `lkm/`；
-4. 在 `index.json` 的 `entries` 增加：
-
-```json
-{
-  "kernel": "6.1.112-android14-11-g75d944e80501-d740000000",
-  "kmi": "android14-6.1",
-  "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/你的文件名.ko",
-  "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/你的文件名.ko",
-  "sha256": "这里填小写 sha256"
-}
-```
-
-`kernel` 必须和目标设备 `uname -r` 的完整输出一致。只写 `6.1` 不会命中，因为客户端是按完整版本精确匹配的。
+新版本用户无需关心本目录；需要某个具体内核的专属 ko 时，请在安装页用「手动选择 .ko 文件」。

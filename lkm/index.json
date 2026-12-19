@@ -1,62 +1,63 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-19",
   "entries": [
     {
       "kernel": "6.1.166-dirty",
       "kmi": "android14-6.1",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
-      "sha256": "4f1c1f679e72b67b94787b5e1b1dd8777b470251e37602d07f83435e745c22ef"
+      "sha256": "b5a227554bab24b4bf29560f94fe97be5d2ce4be4b7c81bc2791a22f09457295"
     },
     {
       "kernel": "6.6.127-4k-g46a034eca005-dirty",
       "kmi": "android15-6.6",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
-      "sha256": "1ba66655e3299ae28a0bb0ae268743dae3a7e4c3cd81c28d83ace118d6c6c691"
+      "sha256": "ac97b18580f8216be15bcb1c28b661c2edf0c59250efbdb4b5fe768f1df8e988"
     },
     {
       "kernel": "6.12.76-4k",
       "kmi": "android16-6.12",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
-      "sha256": "1b5595b444923b4fee058e9feb2777d82a2d4e3ec1828c4e0b3921d00c27d03d"
+      "sha256": "1b977e51390b86070a82f7dca31fbb8f1d12c0ab48631b5a2f0286334e918488"
     },
     {
       "kernel": "6.18.32-4k-g47cc22554442-dirty",
       "kmi": "android17-6.18",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
-      "sha256": "84d8d0bc602a2456968b672eb724bfd2795b1f989e11dd6f99839ada86f1e416"
+      "sha256": "b402868e7f0b8732719ccdcb66faca7f700355a9c290cba7d27b4b7a2c94401f"
     },
     {
       "kernel": "*",
       "kmi": "android14-6.1",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android14-6.1_kernelsu.ko",
-      "sha256": "4f1c1f679e72b67b94787b5e1b1dd8777b470251e37602d07f83435e745c22ef"
+      "sha256": "b5a227554bab24b4bf29560f94fe97be5d2ce4be4b7c81bc2791a22f09457295"
     },
     {
       "kernel": "*",
       "kmi": "android15-6.6",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android15-6.6_kernelsu.ko",
-      "sha256": "1ba66655e3299ae28a0bb0ae268743dae3a7e4c3cd81c28d83ace118d6c6c691"
+      "sha256": "ac97b18580f8216be15bcb1c28b661c2edf0c59250efbdb4b5fe768f1df8e988"
     },
     {
       "kernel": "*",
       "kmi": "android16-6.12",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android16-6.12_kernelsu.ko",
-      "sha256": "1b5595b444923b4fee058e9feb2777d82a2d4e3ec1828c4e0b3921d00c27d03d"
+      "sha256": "1b977e51390b86070a82f7dca31fbb8f1d12c0ab48631b5a2f0286334e918488"
     },
     {
       "kernel": "*",
       "kmi": "android17-6.18",
       "url": "https://cdn.jsdelivr.net/gh/jiangfengcdsdw/JiangFeng-Ultra@main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
       "fallbackUrl": "https://raw.githubusercontent.com/jiangfengcdsdw/JiangFeng-Ultra/main/lkm/jiangfeng_android17-6.18_kernelsu.ko",
-      "sha256": "84d8d0bc602a2456968b672eb724bfd2795b1f989e11dd6f99839ada86f1e416"
+      "sha256": "b402868e7f0b8732719ccdcb66faca7f700355a9c290cba7d27b4b7a2c94401f"
     }
   ]
 }
+
