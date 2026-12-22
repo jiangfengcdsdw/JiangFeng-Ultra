@@ -39,6 +39,7 @@
 - **安装 / 修补一体化**：首页状态卡整块可点，选择 `init_boot.img` 后走 `boot-patch` 流程；修补产物文件名统一为 `jiangfeng...img`。
 - **LKM 选择**：与上游 KernelSU-Next 一致，按当前 KMI 自动载入 APK 内置 LKM（6.1 / 6.6 / 6.12 / 6.18），不再从云端 `lkm/index.json` 拉取或覆盖；自动读取失败或特殊内核时可手动选择 `.ko`，也可按大类切换。
 - **内核版本**：合并 KernelSU-Next 3.4.2-dev，内核 UAPI 升到 **7**；四个分支的内置 LKM 全部按 `dev` 源码 + 江枫证书重新编译（UAPI 7）。
+- **模块安装修复**：APK 内置的 `ksud` / `ksuinit` 已同步为 3.4.2（UAPI 7），解决安装模块时 `UAPI version mismatch: kernel=7, ksud=5` 报错；安装与卸载模块已实机验证正常。
 - **更新检测**：设置页「检查更新」直接读取 GitHub Releases；旧版本用户能收到新版本提示。
 - **纸飞机频道**：首页快捷入口直达 Telegram 更新与反馈频道。
 
@@ -68,7 +69,7 @@
 ## 📥 下载与安装
 
 - **Releases 下载页**：<https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases>
-- 当前版本：`v3.4.2-ultra.13`（versionCode `33413`）
+- 当前版本：`v3.4.2-ultra.14`（versionCode `33414`）
 - 包名：`com.cyanlite.toolbox`（LKM 识别的管理器包名；不要改成 `com.rifsxd.ksunext`，否则会显示“等待内核/离线”）
 
 ### 安装步骤
