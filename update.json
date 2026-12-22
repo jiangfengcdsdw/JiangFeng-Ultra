@@ -1,6 +1,6 @@
 {
-  "version": "v3.4.2-ultra.14",
-  "versionCode": 33414,
-  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v3.4.2-ultra.14/JiangFeng_Ultra_v3.4.2-ultra.14_33414.apk",
-  "changelog": "1. 修复安装模块失败：重编新版 ksud / ksuinit（3.4.2 / UAPI 7），解决 kernel=7、ksud=5 的 UAPI 版本校验报错\n2. 安装模块已实机验证通过（安装 / 卸载正常）\n3. 其余界面与功能同 ultra.13"
+  "version": "v3.4.2-ultra.15",
+  "versionCode": 33415,
+  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v3.4.2-ultra.15/JiangFeng_Ultra_v3.4.2-ultra.15_33415.apk",
+  "changelog": "1. 修复安装模块被风险检测卡住：ksud 不再在 module install 时同步联网拉取 risk.json，改为本地缓存 / 内置规则\n2. 修复云端模块嵌套安装子模块时卡在子模块安装的问题（小新隐藏完整安装验证通过）\n3. 其余功能同 ultra.14"
 }
