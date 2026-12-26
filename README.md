@@ -38,7 +38,7 @@
 - **状态文案**：启动页「欢迎您成为下一个 Ultra VIP！」；开机品牌 `JiangFengUltra`；未获取权限时显示「无权限」；右上角显示 QQ `3673137988`；进行中状态右侧补上 `LKM` 标识。
 - **安装 / 修补一体化**：首页状态卡整块可点，选择 `init_boot.img` 后走 `boot-patch` 流程；修补产物文件名统一为 `jiangfeng...img`。
 - **LKM 选择**：与上游 KernelSU-Next 一致，按当前 KMI 自动载入 APK 内置 LKM（6.1 / 6.6 / 6.12 / 6.18），不再从云端 `lkm/index.json` 拉取或覆盖；自动读取失败或特殊内核时可手动选择 `.ko`，也可按大类切换。
-- **内核版本**：合并 KernelSU-Next 3.4.2-dev，内核 UAPI 升到 **7**；四个分支的内置 LKM 全部按 `dev` 源码 + 江枫证书重新编译（UAPI 7）。
+- **内核版本**：合并 KernelSU-Next 3.4.2-dev 最新 CI（`32cfed953a`，versionCode **33768**），仅同步 `kernel/Makefile` 的 MO 编译参数调整；四个分支的内置 LKM 全部按 `dev` 源码 + 江枫证书重新编译（UAPI 7）。
 - **模块安装修复**：APK 内置的 `ksud` / `ksuinit` 已同步为 3.4.2（UAPI 7），解决安装模块时 `UAPI version mismatch: kernel=7, ksud=5` 报错；安装与卸载模块已实机验证正常。
 - **模块安装卡死修复**：`ksud` 的安装前风险规则检查改为只读本地缓存 / 内置规则，不再在 `module install` 时同步联网拉取 `risk.json`；修复云端模块嵌套安装子模块时卡在风险检测的问题，模块安装也不再固定等待网络超时（实测完整安装云端模块约 48 秒完成）。
 - **更新检测**：设置页「检查更新」直接读取 GitHub Releases；旧版本用户能收到新版本提示。
@@ -58,10 +58,10 @@
 
 | KMI | 适用内核 | 文件 | 大小 | 状态 |
 |---|---|---|---|---|
-| `android14-6.1` | Android 14 / GKI 6.1.x | `jiangfeng_android14-6.1_kernelsu.ko` | 620,288 B | UAPI 7 · 已实机验证 |
-| `android15-6.6` | Android 15 / GKI 6.6.x | `jiangfeng_android15-6.6_kernelsu.ko` | 495,736 B | UAPI 7 · 已打包校验 |
-| `android16-6.12` | Android 16 / GKI 6.12.x | `jiangfeng_android16-6.12_kernelsu.ko` | 586,368 B | UAPI 7 · 已打包校验 |
-| `android17-6.18` | Android 17 / GKI 6.18.x | `jiangfeng_android17-6.18_kernelsu.ko` | 546,952 B | UAPI 7 · 已打包校验 |
+| `android14-6.1` | Android 14 / GKI 6.1.x | `jiangfeng_android14-6.1_kernelsu.ko` | 620,288 B | UAPI 7 · 33768 · 已打包校验 |
+| `android15-6.6` | Android 15 / GKI 6.6.x | `jiangfeng_android15-6.6_kernelsu.ko` | 495,736 B | UAPI 7 · 33768 · 已打包校验 |
+| `android16-6.12` | Android 16 / GKI 6.12.x | `jiangfeng_android16-6.12_kernelsu.ko` | 586,368 B | UAPI 7 · 33768 · 已打包校验 |
+| `android17-6.18` | Android 17 / GKI 6.18.x | `jiangfeng_android17-6.18_kernelsu.ko` | 546,952 B | UAPI 7 · 33768 · 已打包校验 |
 
 > 每个 LKM 只改了管理器证书的长度与哈希常量：内核只认江枫 Ultra，stock KernelSU Next 识别不了。没载入专属 LKM 时，「下一步」会被保护闸拦住。
 
@@ -70,7 +70,7 @@
 ## 📥 下载与安装
 
 - **Releases 下载页**：<https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases>
-- 当前版本：`v3.4.2-ultra.15`（versionCode `33415`）
+- 当前版本：`v3.4.2-ultra.16`（versionCode `33416`）
 - 包名：`com.cyanlite.toolbox`（LKM 识别的管理器包名；不要改成 `com.rifsxd.ksunext`，否则会显示“等待内核/离线”）
 
 ### 安装步骤

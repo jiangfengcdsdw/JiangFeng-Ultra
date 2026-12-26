@@ -1,6 +1,6 @@
 {
-  "version": "v3.4.2-ultra.15",
-  "versionCode": 33415,
-  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v3.4.2-ultra.15/JiangFeng_Ultra_v3.4.2-ultra.15_33415.apk",
-  "changelog": "1. 修复安装模块被风险检测卡住：ksud 不再在 module install 时同步联网拉取 risk.json，改为本地缓存 / 内置规则\n2. 修复云端模块嵌套安装子模块时卡在子模块安装的问题（小新隐藏完整安装验证通过）\n3. 其余功能同 ultra.14"
+  "version": "v3.4.2-ultra.16",
+  "versionCode": 33416,
+  "zipUrl": "https://github.com/jiangfengcdsdw/JiangFeng-Ultra/releases/download/v3.4.2-ultra.16/JiangFeng_Ultra_v3.4.2-ultra.16_33416.apk",
+  "changelog": "1. 合并 KernelSU-Next 最新 CI 32cfed953a（KernelSU 33768），仅同步 kernel/Makefile 的 MO 编译参数调整\n2. 四个 KMI 的内置 LKM 全部按 33768 重新编译，保留江枫包名与证书绑定\n3. 管理器升级 v3.4.2-ultra.16（33416），其余功能与 ultra.15 一致"
 }
